@@ -1,0 +1,85 @@
+body{
+
+display: flex;
+
+color: white;
+
+justify-content: center ;
+
+align-items: center;
+
+height: 100vh;
+
+
+background-color:aqua;
+
+font-size:20px ;
+
+}
+
+
+.container{
+
+
+height: 100vh;
+
+width: 400px;
+
+
+border-radius: 10px;
+
+background-color: blueviolet;
+
+
+}
+h1{
+
+    font-family: 200;
+
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+
+label{
+
+
+    margin-left:50px;
+}
+
+input{
+
+
+height: 25px;
+width: 300px;
+margin-left:50px;
+
+    border-radius: 5px;
+}
+
+
+.submit{
+
+    height: 30px;
+    width: 305px;
+
+
+    margin-top: 10px;
+
+background-color: aqua;
+}
+
+
+.result{
+margin-top: 1.5rem;
+    font-size: 1.2rem;
+    background: #364d79;
+    padding: 1rem;
+    border-radius: 5px;
+    
+
+
+
+
+}

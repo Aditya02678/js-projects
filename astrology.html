@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="astrology.css">
+</head>
+<body>
+
+<div class="container">
+    
+    <h1>Astrology Insight</h1>
+
+<form id="astro">
+
+    <label for="name">First Name:</label>
+
+    <input type="text" id="name" name="name" required>
+
+    <br>
+    <br>
+
+    
+    <label for="Surname">Surname:</label>
+
+    <input type="text" id="Surname" name="Surname" >
+
+
+    <br>
+    <br>
+    
+    <label for="day">Date Of Birth (Day):</label>
+
+    <input type="number" id="day" name="day" min="1"  required>
+    
+
+    <br>
+    <br>
+
+    <label for="Month">Month:</label>
+
+    <input type="number" id="Month" name="Month" min="1" max="12" required>
+
+    <br>
+    <br>
+
+    <label for="Year">Year:</label>
+
+    <input type="number" id="Year" name="Year" min="1900" max="2025" required>
+
+    <br>
+    <br>
+
+    <input type="submit" class="submit" value="Get Insight">
+
+    
+
+</form>
+
+
+<div class="result" id="result"></div>
+
+
+</div>
+</body>
+
+<script src="astrology.js"></script>
+
+</html>

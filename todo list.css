@@ -1,0 +1,33 @@
+body{
+
+
+    display: flex;
+    
+justify-content: center;
+align-items:center ;
+}
+
+
+#main{
+
+
+    width: 400px;
+    height:100vh;
+    background-color: rgba(73, 212, 168, 0.927);
+ border-radius: 10px;
+}
+
+h1{
+
+
+    margin-left: 120px;
+
+
+}
+
+input{
+
+
+
+    margin-left: 10px;
+}

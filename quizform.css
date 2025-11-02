@@ -1,0 +1,63 @@
+.question{
+
+
+    font-size: 18px;
+}
+
+
+h1{
+
+font-weight: 1000;
+text-align: center;
+}
+
+p{
+
+font-weight: 1000;
+
+margin-bottom: 10px;
+
+margin-top: 10px;
+
+
+}
+
+label{
+
+
+
+    margin-left: 10px;
+}
+
+.submit-btn{
+
+
+width: 1000px;
+margin-top: 20px;
+
+background-color: blue;
+
+height: 30px;
+
+
+}
+
+input[type="radio"] {
+  accent-color: blue;
+}
+
+
+#out{
+
+
+
+    margin-left: 10px;
+
+    margin-top: 10px;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    color: blue;
+}
